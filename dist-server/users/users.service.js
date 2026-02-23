@@ -7,7 +7,7 @@ function userServiceFactory(userRepository) {
             return userRepository.getAll(departement);
         },
         getUserById: (userId) => {
-            return userRepository.getById(userId);
+            return userRepository.getById(userId) || null;
         },
         deleteUser: (userId) => {
             userRepository.delete(userId);

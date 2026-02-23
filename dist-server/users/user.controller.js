@@ -47,7 +47,7 @@ function userControllerFactory(userService) {
                     enum: [["J", "M", "S"], "The user departement must be take one of the following values:'S', 'J', 'M'"]
                 }
             };
-            //cretaion de valiation de données
+            //  cretaion de valiation de données
             const validator = (0, scheval_1.createValidator)(validatorConfig);
             const valiationErrors = validator.validate(userData);
             if (valiationErrors.length) {

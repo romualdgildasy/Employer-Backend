@@ -12,7 +12,7 @@ function userRepositoryFactory() {
             return users;
         },
         getById: (userId) => {
-            return users.find((user) => user.id === userId);
+            return users.find((user) => user.id === userId) || null;
         },
         delete: (userId) => {
             users = users.filter((user) => user.id !== userId);
